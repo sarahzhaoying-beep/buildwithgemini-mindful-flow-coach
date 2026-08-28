@@ -76,6 +76,17 @@ agents-cli deploy --project qwiklabs-gcp-04-01eb02111f39 --region us-east1
 
 ---
 
+## 📚 Skill Documentation
+
+The complete library of agent development skills, code patterns, and reference documentation used to build, evaluate, deploy, and customize this project is available in the [`skills/`](./skills/README.md) directory:
+
+* 🤖 [**ADK Suite**](./skills/adk-suite/google-agents-cli-workflow/SKILL.md): ADK CLI workflow, agent coding patterns, scaffold, deployment, evaluation, observability, and publishing.
+* ☁️ [**Google Cloud AI**](./skills/google-cloud-ai/setup-memory-bank/SKILL.md): Vertex AI Memory Bank, RAG Engine integration, and Antigravity SDK.
+* 🎨 [**Frontend & UI**](./skills/frontend-ui/enable-a2ui/SKILL.md): Declarative A2UI card schemas and full-stack FastAPI streaming interface.
+* 🧰 [**Workflows & Tools**](./skills/workflows-and-tools/publish-to-github/SKILL.md): GitHub publishing workflows, project briefs, setup troubleshooting, and Antigravity reference guides.
+
+---
+
 ## 📜 License
 
 Apache 2.0 License. Built with Google Agent Development Kit (ADK) & Vertex AI.
